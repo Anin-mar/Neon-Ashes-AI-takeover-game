@@ -4,7 +4,7 @@
 A fast-paced synthwave arcade shooter built for **Meltdown Hacks**, inspired by classic space-shooter games like *Blastar* and reimagined in a neon cyberpunk apocalyptic town.
 
 ## 🎮 Play Live
-**[Play Neon Ashes: AI Takeover](Neon_Ashes_AI_Takeover.html)**
+**[Play Neon Ashes: AI Takeover](index.html)**
 
 ## ✨ Features
 - **Daily Directive System:** Refreshes every 24 hours with a fresh daily bounty and challenge modifier (e.g., *HOT HANDS — Earn 500 credits from robot takedowns*).
